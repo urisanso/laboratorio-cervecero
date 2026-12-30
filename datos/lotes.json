@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "recipe": {
+    "litres": 5,
+    "eff": 72,
+    "aa": 6,
+    "evap": 1.5,
+    "absorb": 0.77,
+    "kettle": 0.3,
+    "fermentLoss": 0.7,
+    "grainTemp": 22,
+    "mash": 66,
+    "og": 1.047,
+    "atten": 79,
+    "co2": 2.4
+  },
+  "shopping": [],
+  "prices": {},
+  "lots": [],
+  "active": ""
+}
