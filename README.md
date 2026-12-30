@@ -29,3 +29,12 @@ Consulta mediante páginas indexadas de Malt el 28/12/2026; precios orientativos
 
 ## Comprobaciones
 `npm test` verifica cálculos; `npm run build` comprueba TypeScript y empaqueta la PWA.
+
+## Sincronización GitHub (opt-in)
+El archivo `datos/lotes.json` está en la rama pública `datos-cerveceros`. Cambios allí no despliegan Pages, que sigue únicamente `main`. Los datos publicados y su historial son visibles para cualquiera; no incluir información personal ni credenciales. La sincronización se realiza explícitamente: consultar la copia remota, cargarla o guardar el JSON local tras confirmar. Para guardar, generar un token fine-grained limitado a este repositorio y Contents Read/write, con expiración corta. No dar permiso Workflows. El token se conserva únicamente en el estado temporal de la pantalla y se borra tras guardar o abandonar la pantalla. No se envía a otros servicios ni se incluye en JSON. Cada escritura requiere SHA remoto para evitar actualizaciones concurrentes; no hay merge automático. La copia local sigue funcionando sin Internet.
+
+## Amortización
+Cargar el costo reutilizable de cada herramienta y su vida útil en lotes. No duplicar un kit y sus partes; consumibles por separado. El costo total del lote incluye consumo proporcional de insumos, extras y amortización por herramienta. Al seleccionar un lote y registrar su costo se conserva el precio histórico. Precios cero = pendientes de completar.
+
+## Imágenes y diagnóstico
+La guía contiene 16 ilustraciones generadas por IA (no fotografías documentales); seguir el texto, no la apariencia de las graduaciones. Los síntomas y recomendaciones de diagnóstico son hipótesis; bibliografía BJCP y AHA.
